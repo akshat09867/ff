@@ -1,10 +1,10 @@
 Package: grepreaper
 Title: Efficient Data Filtering and Aggregation Using Grep
-Version: 0.0.0.9000
+Version: 0.1.1
 Authors@R: 
     c(
     person("David", "Shilane", role = "aut", email = "david.shilane@columbia.edu"),
-    person("Atharv", "Raskar", role = "aut"),
+    person("Atharv", "Raskar", role = "aut", email= "raskaratharv28@gmail.com"),
     person("Akshat", "Maurya", role = c("aut", "cre"), email = "codingmaster902@gmail.com")
     )
 Description: Provides an interface to the system-level 'grep' utility for 
